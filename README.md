@@ -2,7 +2,7 @@
 
 A campus meal plan prototype for Swiggy Food for Thought 2.0. Students can book a meal when they skip the hostel mess and collect it during a shared delivery window at the campus gate.
 
-[Open the interactive prototype](https://mess-mode-campus.plumdhole128.chatgpt.site/) · [Watch the walkthrough](https://mess-mode-campus.plumdhole128.chatgpt.site/#walkthrough)
+[Open the interactive prototype](https://adityamengar.github.io/Swiggy-Hackathon/) 
 
 ![Aarav's Gate Drop walkthrough](art/cover.jpg)
 
